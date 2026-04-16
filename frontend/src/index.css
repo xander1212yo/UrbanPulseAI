@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@source "./src";
+
+@theme {
+  --color-background: #0a0a0f;
+  --color-glass: rgba(255, 255, 255, 0.05);
+  --color-glassBorder: rgba(255, 255, 255, 0.1);
+  --color-neonBlue: #00f0ff;
+  --color-neonPurple: #b026ff;
+  --color-neonTeal: #00ffcc;
+  --font-sans: "Inter", sans-serif;
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply bg-glass border border-glassBorder backdrop-blur-md shadow-lg rounded-2xl;
+  }
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
